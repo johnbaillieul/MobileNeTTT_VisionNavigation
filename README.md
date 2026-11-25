@@ -24,7 +24,7 @@ The main code is represented by 2 nodes: the `/nodes/compute_ttt.py` is  respons
 
 ##  License and attribution
 
-If you use the code in this repository, please cite [our paper](https://arxiv.org/abs/2111.09669). The code is available under the [BSD-2-Clause License](./LICENSE).
+If you use the code in this repository, please cite [our paper](https://arxiv.org/abs/2611.29454). The code is available under the [BSD-2-Clause License](./LICENSE).
 
 ```bibtex
 @misc{boretti2026mobilenetttlightweightdnnbasedtimetotransit,
