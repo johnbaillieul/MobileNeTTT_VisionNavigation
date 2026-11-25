@@ -27,11 +27,15 @@ The main code is represented by 2 nodes: the `/nodes/compute_ttt.py` is  respons
 If you use the code in this repository, please cite [our paper](https://arxiv.org/abs/2111.09669). The code is available under the [BSD-2-Clause License](./LICENSE).
 
 ```bibtex
-@inproceedings{bbzbaillieul2021,
-      title={Visual Navigation Using Sparse Optical Flow and Time-to-Transit},
-      author={Boretti, Chiara and Bich, Philippe and Zhang, Yanyu and Baillieul, John},
-      booktitle={IEEE International Conference on Robotics and Automation},
-      year={2022}
+@misc{boretti2026mobilenetttlightweightdnnbasedtimetotransit,
+      title={MobileNeTTT: a Lightweight DNN-based Time-To-Transit Estimator for Visual Navigation}, 
+      author={Chiara Boretti and Philippe Bich and Manuel Morteo and Roberto Tron and John Baillieul},
+      year={2026},
+      eprint={2611.29454},
+      archivePrefix={arXiv},
+      primaryClass={cs.RO},
+      url={https://arxiv.org/abs/2611.29454},
+      note={Submitted to IEEE Robotics and Automation Letters,
 }
 ```
 ## Prerequisites
