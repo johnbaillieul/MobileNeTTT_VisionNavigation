@@ -38,7 +38,7 @@ If you use the code in this repository, please cite [our paper](https://arxiv.or
       note={Submitted to IEEE Robotics and Automation Letters,
 }
 ```
-## Quick start
+## Data repository quick start
 curl -L -o "https://zenodo.org/records/24836894" \
 
 ## Prerequisites
