@@ -40,6 +40,7 @@ If you use the code in this repository, please cite [our paper](https://arxiv.or
 ```
 ## Quick start
 curl -L -o "https://zenodo.org/records"
+curl -L -o "https://zenodo.org/uploads/24836894"
 ## Prerequisites
 - Python 3.12
 - PyTorch with CUDA
